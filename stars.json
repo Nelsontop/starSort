@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-18T19:00:05.985440+00:00",
+  "last_updated": "2026-12-19T19:00:20.608861+00:00",
   "categories": [
     {
       "id": "ai-tools",
       "name": "AI 工具",
       "description": "AI Agent 平台、编码工具、框架等项目",
-      "count": 75,
+      "count": 76,
       "tint": "salmon"
     },
     {
@@ -26,7 +26,7 @@
       "id": "dev-tools",
       "name": "开发者工具",
       "description": "面向开发者的工具",
-      "count": 15,
+      "count": 16,
       "tint": "olive"
     },
     {
@@ -116,6 +116,34 @@
   ],
   "stars": [
     {
+      "full_name": "jidouqie/goldcage",
+      "description": "GoldCage 金丝笼：免费开源的 Claude 隔离桌面环境（Docker + XFCE + Selkies），全部流量经代理转发，每台实例使用随机身份，支持一机多开。作者 jidouqie · 抖音「吉豆茄」",
+      "language": "Shell",
+      "topics": [
+        "claude",
+        "claude-code",
+        "docker",
+        "isolation",
+        "privacy",
+        "remote-desktop",
+        "sandbox",
+        "selkies",
+        "sing-box",
+        "xfce"
+      ],
+      "html_url": "https://github.com/jidouqie/goldcage",
+      "stargazers_count": 318,
+      "forks_count": 95,
+      "created_at": "2026-12-13T08:58:04Z",
+      "updated_at": "2026-12-15T14:48:28Z",
+      "categories": [
+        "ai-tools",
+        "dev-tools"
+      ],
+      "analyzed_at": "2026-12-19T19:00:20.608018+00:00",
+      "override": false
+    },
+    {
       "full_name": "elementalsouls/Claude-BugHunter",
       "description": "一个面向漏洞挖掘与外部红队工作的 Claude Code 技能包——包含 85 个技能和 16 个斜杠命令",
       "language": "Python",
@@ -138,15 +166,15 @@
         "web-security"
       ],
       "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "stargazers_count": 39424,
-      "forks_count": 3640,
+      "stargazers_count": 39663,
+      "forks_count": 3655,
       "created_at": "2026-05-05T11:22:32Z",
-      "updated_at": "2026-12-18T04:28:32Z",
+      "updated_at": "2026-12-19T04:27:39Z",
       "categories": [
         "skills",
         "dev-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983525+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608037+00:00",
       "override": false
     },
     {
@@ -164,15 +192,15 @@
         "svg"
       ],
       "html_url": "https://github.com/cathrynlavery/diagram-design",
-      "stargazers_count": 82849,
-      "forks_count": 5699,
+      "stargazers_count": 82993,
+      "forks_count": 5709,
       "created_at": "2026-04-16T18:01:16Z",
-      "updated_at": "2026-12-18T08:15:12Z",
+      "updated_at": "2026-12-19T15:48:31Z",
       "categories": [
         "skills",
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983572+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608042+00:00",
       "override": false
     },
     {
@@ -180,6 +208,7 @@
       "description": "Orca 让你用自己的订阅（如 Claude Code、Grok、Agy、Codex）运行一支机器人舰队。",
       "language": "TypeScript",
       "topics": [
+        "ade",
         "agent-ide",
         "ai-agents",
         "automation",
@@ -190,7 +219,6 @@
         "grok-bot",
         "hermes-agent",
         "mobile-app",
-        "muse",
         "openclaw",
         "opencode",
         "orchestration",
@@ -202,15 +230,15 @@
         "yc-backed"
       ],
       "html_url": "https://github.com/stablyai/orca",
-      "stargazers_count": 194214,
-      "forks_count": 12550,
+      "stargazers_count": 196381,
+      "forks_count": 12716,
       "created_at": "2026-03-17T03:28:57Z",
-      "updated_at": "2026-12-18T18:59:57Z",
+      "updated_at": "2026-12-19T18:58:27Z",
       "categories": [
         "ai-tools",
         "dev-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983582+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608046+00:00",
       "override": false
     },
     {
@@ -226,14 +254,14 @@
         "tv"
       ],
       "html_url": "https://github.com/pan8664716/HGTV",
-      "stargazers_count": 1678,
-      "forks_count": 132,
+      "stargazers_count": 1692,
+      "forks_count": 134,
       "created_at": "2026-10-26T11:52:54Z",
-      "updated_at": "2026-12-18T07:54:21Z",
+      "updated_at": "2026-12-19T15:47:34Z",
       "categories": [
         "music-entertainment"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983590+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608049+00:00",
       "override": false
     },
     {
@@ -251,14 +279,14 @@
         "xifan"
       ],
       "html_url": "https://github.com/jackotom/hongguo-drama",
-      "stargazers_count": 3465,
-      "forks_count": 577,
+      "stargazers_count": 3501,
+      "forks_count": 583,
       "created_at": "2026-10-07T00:06:45Z",
-      "updated_at": "2026-12-18T11:57:31Z",
+      "updated_at": "2026-12-19T10:29:12Z",
       "categories": [
         "music-entertainment"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983598+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608055+00:00",
       "override": false
     },
     {
@@ -267,15 +295,15 @@
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/VaneAi888/vane-gpt-image-skills",
-      "stargazers_count": 2525,
-      "forks_count": 281,
+      "stargazers_count": 2556,
+      "forks_count": 284,
       "created_at": "2026-11-05T08:14:40Z",
       "updated_at": "2026-12-03T14:58:03Z",
       "categories": [
         "skills",
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983611+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608059+00:00",
       "override": false
     },
     {
@@ -290,14 +318,14 @@
         "yangshipin"
       ],
       "html_url": "https://github.com/akiralereal/iptv",
-      "stargazers_count": 3441,
-      "forks_count": 798,
+      "stargazers_count": 3460,
+      "forks_count": 802,
       "created_at": "2026-02-05T07:33:46Z",
-      "updated_at": "2026-12-18T13:49:54Z",
+      "updated_at": "2026-12-19T12:40:38Z",
       "categories": [
         "music-entertainment"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983619+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608062+00:00",
       "override": false
     },
     {
@@ -323,14 +351,14 @@
         "webui"
       ],
       "html_url": "https://github.com/agentscope-ai/QwenPaw",
-      "stargazers_count": 38519,
-      "forks_count": 3375,
+      "stargazers_count": 38551,
+      "forks_count": 3379,
       "created_at": "2026-02-24T03:42:56Z",
       "updated_at": "2026-12-18T04:54:46Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983626+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608066+00:00",
       "override": false
     },
     {
@@ -358,16 +386,16 @@
         "vlm"
       ],
       "html_url": "https://github.com/JuneYaooo/rea-video",
-      "stargazers_count": 20139,
-      "forks_count": 2846,
+      "stargazers_count": 20370,
+      "forks_count": 2877,
       "created_at": "2026-10-29T16:15:01Z",
-      "updated_at": "2026-12-17T15:21:43Z",
+      "updated_at": "2026-12-19T02:03:40Z",
       "categories": [
         "skills",
         "video-tools",
         "multimodal"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983633+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608069+00:00",
       "override": false
     },
     {
@@ -376,15 +404,15 @@
       "language": "TypeScript",
       "topics": [],
       "html_url": "https://github.com/andyhuo520/digital-human-koubo",
-      "stargazers_count": 2371,
-      "forks_count": 528,
+      "stargazers_count": 2399,
+      "forks_count": 534,
       "created_at": "2026-10-26T04:34:09Z",
       "updated_at": "2026-10-31T12:05:46Z",
       "categories": [
         "ai-content-creation",
         "video-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983641+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608073+00:00",
       "override": false
     },
     {
@@ -414,15 +442,15 @@
         "xpath"
       ],
       "html_url": "https://github.com/D4Vinci/Scrapling",
-      "stargazers_count": 109846,
-      "forks_count": 11600,
+      "stargazers_count": 109949,
+      "forks_count": 11611,
       "created_at": "2024-10-13T20:29:53Z",
-      "updated_at": "2026-12-17T17:13:52Z",
+      "updated_at": "2026-12-19T17:37:16Z",
       "categories": [
         "dev-tools",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983649+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608076+00:00",
       "override": false
     },
     {
@@ -448,15 +476,15 @@
         "web"
       ],
       "html_url": "https://github.com/e2e-inc/e2e",
-      "stargazers_count": 15213,
-      "forks_count": 889,
+      "stargazers_count": 15226,
+      "forks_count": 891,
       "created_at": "2026-07-22T09:29:04Z",
-      "updated_at": "2026-12-18T18:59:09Z",
+      "updated_at": "2026-12-19T18:25:27Z",
       "categories": [
         "dev-tools",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983657+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608080+00:00",
       "override": false
     },
     {
@@ -477,15 +505,15 @@
         "llm"
       ],
       "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "stargazers_count": 63425,
-      "forks_count": 2440,
+      "stargazers_count": 65352,
+      "forks_count": 2501,
       "created_at": "2026-10-25T08:09:52Z",
-      "updated_at": "2026-12-18T18:45:52Z",
+      "updated_at": "2026-12-19T17:51:12Z",
       "categories": [
         "ai-tools",
         "dev-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983663+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608084+00:00",
       "override": false
     },
     {
@@ -494,14 +522,14 @@
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/cv-cat/DouYin_Spider",
-      "stargazers_count": 3869,
-      "forks_count": 1024,
+      "stargazers_count": 3873,
+      "forks_count": 1027,
       "created_at": "2023-10-17T08:30:42Z",
       "updated_at": "2026-10-23T03:24:05Z",
       "categories": [
         "dev-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983672+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608087+00:00",
       "override": false
     },
     {
@@ -530,7 +558,7 @@
         "ai-tools",
         "music-entertainment"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983679+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608091+00:00",
       "override": false
     },
     {
@@ -555,15 +583,15 @@
         "windows"
       ],
       "html_url": "https://github.com/yetone/magpie",
-      "stargazers_count": 50216,
-      "forks_count": 4742,
+      "stargazers_count": 50470,
+      "forks_count": 4775,
       "created_at": "2026-09-23T16:22:35Z",
-      "updated_at": "2026-12-18T18:53:10Z",
+      "updated_at": "2026-12-19T18:38:55Z",
       "categories": [
         "ai-tools",
         "dev-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983687+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608095+00:00",
       "override": false
     },
     {
@@ -586,14 +614,14 @@
         "windows"
       ],
       "html_url": "https://github.com/makecindy/cindy",
-      "stargazers_count": 11314,
-      "forks_count": 1564,
+      "stargazers_count": 11326,
+      "forks_count": 1568,
       "created_at": "2026-07-22T17:49:34Z",
-      "updated_at": "2026-12-18T18:59:52Z",
+      "updated_at": "2026-12-19T18:59:38Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983694+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608098+00:00",
       "override": false
     },
     {
@@ -615,14 +643,14 @@
         "resume"
       ],
       "html_url": "https://github.com/ai-job-search-dev/ai-job-search",
-      "stargazers_count": 76523,
-      "forks_count": 24110,
+      "stargazers_count": 76599,
+      "forks_count": 24138,
       "created_at": "2026-03-18T14:33:04Z",
       "updated_at": "2026-12-18T17:17:07Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983702+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608102+00:00",
       "override": false
     },
     {
@@ -638,14 +666,14 @@
       ],
       "html_url": "https://github.com/zhouwei713/luobo-ppt",
       "stargazers_count": 563,
-      "forks_count": 103,
+      "forks_count": 104,
       "created_at": "2026-10-08T11:50:44Z",
       "updated_at": "2026-10-22T23:49:10Z",
       "categories": [
         "skills",
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983709+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608106+00:00",
       "override": false
     },
     {
@@ -661,14 +689,14 @@
         "skills"
       ],
       "html_url": "https://github.com/addyosmani/agent-skills",
-      "stargazers_count": 125616,
-      "forks_count": 13100,
+      "stargazers_count": 125760,
+      "forks_count": 13114,
       "created_at": "2026-02-15T20:20:26Z",
-      "updated_at": "2026-12-03T05:46:19Z",
+      "updated_at": "2026-12-19T18:46:25Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983717+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608110+00:00",
       "override": false
     },
     {
@@ -683,7 +711,7 @@
         "video-processing"
       ],
       "html_url": "https://github.com/chengyi-ai/native-subtitle-quote-image",
-      "stargazers_count": 3053,
+      "stargazers_count": 3054,
       "forks_count": 296,
       "created_at": "2026-08-16T10:35:30Z",
       "updated_at": "2026-12-09T03:09:04Z",
@@ -691,7 +719,7 @@
         "skills",
         "video-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983723+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608113+00:00",
       "override": false
     },
     {
@@ -711,15 +739,15 @@
         "questions-and-answers"
       ],
       "html_url": "https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise",
-      "stargazers_count": 2287,
-      "forks_count": 256,
+      "stargazers_count": 2289,
+      "forks_count": 257,
       "created_at": "2026-09-19T04:14:43Z",
-      "updated_at": "2026-12-16T01:53:21Z",
+      "updated_at": "2026-12-19T01:59:18Z",
       "categories": [
         "education-resources",
         "guide"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983731+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608117+00:00",
       "override": false
     },
     {
@@ -734,15 +762,15 @@
         "llm"
       ],
       "html_url": "https://github.com/ranxi2001/zero2Agent",
-      "stargazers_count": 1317,
+      "stargazers_count": 1320,
       "forks_count": 71,
       "created_at": "2026-03-27T08:25:00Z",
-      "updated_at": "2026-12-18T04:45:20Z",
+      "updated_at": "2026-12-19T04:37:55Z",
       "categories": [
         "education-resources",
         "guide"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983738+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608120+00:00",
       "override": false
     },
     {
@@ -772,16 +800,16 @@
         "video-generation"
       ],
       "html_url": "https://github.com/hypit-ai/hypit",
-      "stargazers_count": 33239,
-      "forks_count": 3972,
+      "stargazers_count": 33159,
+      "forks_count": 3976,
       "created_at": "2026-07-29T18:49:19Z",
-      "updated_at": "2026-12-18T17:46:57Z",
+      "updated_at": "2026-12-19T16:10:40Z",
       "categories": [
         "video-tools",
         "ai-tools",
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983746+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608124+00:00",
       "override": false
     },
     {
@@ -802,15 +830,15 @@
         "vector-database"
       ],
       "html_url": "https://github.com/volcengine/OpenViking",
-      "stargazers_count": 43839,
-      "forks_count": 3720,
+      "stargazers_count": 43860,
+      "forks_count": 3729,
       "created_at": "2026-01-05T07:11:17Z",
-      "updated_at": "2026-12-18T15:39:38Z",
+      "updated_at": "2026-12-19T14:53:09Z",
       "categories": [
         "ai-tools",
         "knowledge-management"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983753+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608130+00:00",
       "override": false
     },
     {
@@ -840,15 +868,15 @@
         "visualization"
       ],
       "html_url": "https://github.com/tt-a1i/archify",
-      "stargazers_count": 112118,
-      "forks_count": 7684,
+      "stargazers_count": 112345,
+      "forks_count": 7707,
       "created_at": "2026-04-15T05:27:37Z",
-      "updated_at": "2026-12-18T18:39:06Z",
+      "updated_at": "2026-12-19T18:54:09Z",
       "categories": [
         "skills",
         "dev-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983765+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608133+00:00",
       "override": false
     },
     {
@@ -870,14 +898,14 @@
         "voice-assistant"
       ],
       "html_url": "https://github.com/agentscope-ai/agentscope",
-      "stargazers_count": 37733,
-      "forks_count": 4078,
+      "stargazers_count": 37770,
+      "forks_count": 4080,
       "created_at": "2024-01-12T03:41:59Z",
       "updated_at": "2026-12-18T04:20:21Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983773+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608137+00:00",
       "override": false
     },
     {
@@ -895,14 +923,14 @@
         "web-archiving"
       ],
       "html_url": "https://github.com/boyang-hu/website-rebuild-skill",
-      "stargazers_count": 1963,
-      "forks_count": 339,
+      "stargazers_count": 1983,
+      "forks_count": 342,
       "created_at": "2026-08-11T03:50:30Z",
       "updated_at": "2026-11-22T11:50:19Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983781+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608141+00:00",
       "override": false
     },
     {
@@ -917,15 +945,15 @@
         "skill-evaluation"
       ],
       "html_url": "https://github.com/alibaba/skill-up",
-      "stargazers_count": 1581,
-      "forks_count": 137,
+      "stargazers_count": 1584,
+      "forks_count": 138,
       "created_at": "2026-05-09T10:09:28Z",
       "updated_at": "2026-12-18T02:42:57Z",
       "categories": [
         "skills",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983789+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608144+00:00",
       "override": false
     },
     {
@@ -943,14 +971,14 @@
         "dsh-plugin-desktop"
       ],
       "html_url": "https://github.com/anywhere-labs/dsh-desktop",
-      "stargazers_count": 37941,
-      "forks_count": 1707,
+      "stargazers_count": 37977,
+      "forks_count": 1712,
       "created_at": "2026-08-13T16:30:50Z",
-      "updated_at": "2026-12-17T15:48:51Z",
+      "updated_at": "2026-12-19T11:24:12Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983796+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608148+00:00",
       "override": false
     },
     {
@@ -959,14 +987,14 @@
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/Kruk2/jasna",
-      "stargazers_count": 6759,
-      "forks_count": 601,
+      "stargazers_count": 6791,
+      "forks_count": 603,
       "created_at": "2026-01-18T21:13:39Z",
-      "updated_at": "2026-12-18T09:21:50Z",
+      "updated_at": "2026-12-19T11:49:33Z",
       "categories": [
         "video-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983804+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608151+00:00",
       "override": false
     },
     {
@@ -975,14 +1003,14 @@
       "language": "CSS",
       "topics": [],
       "html_url": "https://github.com/Nutlope/hallmark",
-      "stargazers_count": 71274,
-      "forks_count": 4098,
+      "stargazers_count": 71446,
+      "forks_count": 4119,
       "created_at": "2026-04-27T20:47:10Z",
       "updated_at": "2026-11-11T11:56:16Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983811+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608155+00:00",
       "override": false
     },
     {
@@ -991,14 +1019,14 @@
       "language": "TypeScript",
       "topics": [],
       "html_url": "https://github.com/liliMozi/openhanako",
-      "stargazers_count": 6924,
-      "forks_count": 588,
+      "stargazers_count": 6927,
+      "forks_count": 587,
       "created_at": "2026-03-15T07:01:45Z",
       "updated_at": "2026-12-17T10:47:28Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983819+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608158+00:00",
       "override": false
     },
     {
@@ -1022,7 +1050,7 @@
         "skills",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983826+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608162+00:00",
       "override": false
     },
     {
@@ -1036,14 +1064,14 @@
         "dsh-plugin"
       ],
       "html_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stargazers_count": 297181,
-      "forks_count": 37400,
+      "stargazers_count": 297554,
+      "forks_count": 37463,
       "created_at": "2026-08-13T11:56:32Z",
       "updated_at": "2026-12-17T11:51:47Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983833+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608167+00:00",
       "override": false
     },
     {
@@ -1059,14 +1087,14 @@
         "productivity"
       ],
       "html_url": "https://github.com/ayghri/i-have-adhd",
-      "stargazers_count": 67028,
-      "forks_count": 3963,
+      "stargazers_count": 67118,
+      "forks_count": 3968,
       "created_at": "2026-05-13T20:42:06Z",
       "updated_at": "2026-12-10T06:09:59Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983846+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608171+00:00",
       "override": false
     },
     {
@@ -1088,14 +1116,14 @@
         "tui"
       ],
       "html_url": "https://github.com/1jehuang/jcode",
-      "stargazers_count": 22677,
-      "forks_count": 2681,
+      "stargazers_count": 22737,
+      "forks_count": 2689,
       "created_at": "2026-01-05T09:43:36Z",
-      "updated_at": "2026-12-18T16:01:15Z",
+      "updated_at": "2026-12-19T18:49:13Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983853+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608174+00:00",
       "override": false
     },
     {
@@ -1119,14 +1147,14 @@
         "self-hosted"
       ],
       "html_url": "https://github.com/different-ai/openwork",
-      "stargazers_count": 24820,
-      "forks_count": 2551,
+      "stargazers_count": 24825,
+      "forks_count": 2552,
       "created_at": "2026-01-14T01:39:31Z",
-      "updated_at": "2026-12-18T18:52:05Z",
+      "updated_at": "2026-12-19T17:52:00Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983860+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608178+00:00",
       "override": false
     },
     {
@@ -1149,14 +1177,14 @@
         "study-tools"
       ],
       "html_url": "https://github.com/virgiliojr94/book-to-skill",
-      "stargazers_count": 40562,
-      "forks_count": 4363,
+      "stargazers_count": 40589,
+      "forks_count": 4368,
       "created_at": "2026-05-01T02:09:39Z",
-      "updated_at": "2026-12-13T21:21:54Z",
+      "updated_at": "2026-12-19T04:56:20Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983868+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608181+00:00",
       "override": false
     },
     {
@@ -1176,14 +1204,14 @@
         "rnn"
       ],
       "html_url": "https://github.com/microsoft/AI-For-Beginners",
-      "stargazers_count": 72007,
-      "forks_count": 14109,
+      "stargazers_count": 72040,
+      "forks_count": 14118,
       "created_at": "2021-03-03T16:27:36Z",
-      "updated_at": "2026-12-18T18:09:44Z",
+      "updated_at": "2026-12-19T15:29:05Z",
       "categories": [
         "education-resources"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983875+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608185+00:00",
       "override": false
     },
     {
@@ -1202,14 +1230,14 @@
         "vector-search"
       ],
       "html_url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stargazers_count": 31549,
-      "forks_count": 3108,
+      "stargazers_count": 31550,
+      "forks_count": 3111,
       "created_at": "2026-04-07T06:34:26Z",
-      "updated_at": "2026-12-18T14:07:28Z",
+      "updated_at": "2026-12-19T14:06:07Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983882+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608188+00:00",
       "override": false
     },
     {
@@ -1233,14 +1261,14 @@
         "transformers"
       ],
       "html_url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "stargazers_count": 125628,
-      "forks_count": 67900,
+      "stargazers_count": 125666,
+      "forks_count": 67918,
       "created_at": "2023-06-19T16:28:59Z",
-      "updated_at": "2026-12-18T18:46:53Z",
+      "updated_at": "2026-12-19T14:11:39Z",
       "categories": [
         "education-resources"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983890+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608192+00:00",
       "override": false
     },
     {
@@ -1249,14 +1277,14 @@
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/myfanhua/turb-gpt-free-register",
-      "stargazers_count": 1974,
-      "forks_count": 665,
+      "stargazers_count": 1977,
+      "forks_count": 663,
       "created_at": "2026-07-10T09:00:58Z",
       "updated_at": "2026-12-15T15:11:38Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983897+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608196+00:00",
       "override": false
     },
     {
@@ -1272,7 +1300,7 @@
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983904+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608199+00:00",
       "override": false
     },
     {
@@ -1300,15 +1328,15 @@
         "workbuddy"
       ],
       "html_url": "https://github.com/simonlin1212/Vibe-Research",
-      "stargazers_count": 4318,
+      "stargazers_count": 4324,
       "forks_count": 797,
       "created_at": "2026-07-05T06:30:55Z",
-      "updated_at": "2026-12-18T14:22:01Z",
+      "updated_at": "2026-12-19T07:06:31Z",
       "categories": [
         "finance-tools",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983912+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608204+00:00",
       "override": false
     },
     {
@@ -1333,7 +1361,7 @@
         "skills",
         "video-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983924+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608208+00:00",
       "override": false
     },
     {
@@ -1353,7 +1381,7 @@
         "xiaohongshu"
       ],
       "html_url": "https://github.com/yanhua1010/self-media-content-workflow",
-      "stargazers_count": 787,
+      "stargazers_count": 789,
       "forks_count": 121,
       "created_at": "2026-07-22T06:20:17Z",
       "updated_at": "2026-12-13T07:26:12Z",
@@ -1361,7 +1389,7 @@
         "skills",
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983932+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608211+00:00",
       "override": false
     },
     {
@@ -1380,14 +1408,14 @@
         "vibe-coding"
       ],
       "html_url": "https://github.com/KKKKhazix/khazix-skills",
-      "stargazers_count": 24216,
-      "forks_count": 2506,
+      "stargazers_count": 24262,
+      "forks_count": 2508,
       "created_at": "2026-04-06T07:37:02Z",
       "updated_at": "2026-12-09T21:52:01Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983939+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608215+00:00",
       "override": false
     },
     {
@@ -1409,14 +1437,14 @@
         "tree-sitter"
       ],
       "html_url": "https://github.com/tirth8205/code-review-graph",
-      "stargazers_count": 33209,
-      "forks_count": 3030,
+      "stargazers_count": 33220,
+      "forks_count": 3031,
       "created_at": "2026-02-26T17:25:13Z",
       "updated_at": "2026-12-17T11:31:58Z",
       "categories": [
         "dev-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983946+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608218+00:00",
       "override": false
     },
     {
@@ -1439,14 +1467,14 @@
         "reinforcement-learning"
       ],
       "html_url": "https://github.com/bojieli/ai-agent-book",
-      "stargazers_count": 61746,
-      "forks_count": 7299,
+      "stargazers_count": 61783,
+      "forks_count": 7300,
       "created_at": "2025-09-09T02:41:44Z",
       "updated_at": "2026-12-16T04:07:42Z",
       "categories": [
         "education-resources"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983954+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608222+00:00",
       "override": false
     },
     {
@@ -1462,7 +1490,7 @@
       "categories": [
         "resource-collections"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983961+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608225+00:00",
       "override": false
     },
     {
@@ -1486,15 +1514,15 @@
         "video-production"
       ],
       "html_url": "https://github.com/Vincentwei1021/video-shotcraft",
-      "stargazers_count": 27814,
-      "forks_count": 2515,
+      "stargazers_count": 27962,
+      "forks_count": 2537,
       "created_at": "2026-07-19T11:44:41Z",
       "updated_at": "2026-12-17T15:52:51Z",
       "categories": [
         "skills",
         "video-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983968+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608228+00:00",
       "override": false
     },
     {
@@ -1503,14 +1531,14 @@
       "language": "TypeScript",
       "topics": [],
       "html_url": "https://github.com/earendil-works/pi",
-      "stargazers_count": 127673,
-      "forks_count": 16608,
+      "stargazers_count": 127766,
+      "forks_count": 16627,
       "created_at": "2025-08-09T14:03:50Z",
-      "updated_at": "2026-12-18T18:37:48Z",
+      "updated_at": "2026-12-19T18:57:01Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983976+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608232+00:00",
       "override": false
     },
     {
@@ -1534,14 +1562,14 @@
         "zhipin"
       ],
       "html_url": "https://github.com/eatmoreduck/boss-zhipin-scraper",
-      "stargazers_count": 1892,
-      "forks_count": 247,
+      "stargazers_count": 1893,
+      "forks_count": 248,
       "created_at": "2026-06-11T14:48:30Z",
       "updated_at": "2026-12-01T08:27:12Z",
       "categories": [
         "dev-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983983+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608235+00:00",
       "override": false
     },
     {
@@ -1564,15 +1592,15 @@
         "wav2lip"
       ],
       "html_url": "https://github.com/lipku/LiveTalking",
-      "stargazers_count": 12017,
-      "forks_count": 1975,
+      "stargazers_count": 12021,
+      "forks_count": 1977,
       "created_at": "2023-12-19T01:32:46Z",
       "updated_at": "2026-12-17T12:06:36Z",
       "categories": [
         "ai-tools",
         "video-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.983990+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608239+00:00",
       "override": false
     },
     {
@@ -1589,7 +1617,7 @@
         "skills",
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984002+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608242+00:00",
       "override": false
     },
     {
@@ -1598,14 +1626,14 @@
       "language": "JavaScript",
       "topics": [],
       "html_url": "https://github.com/eze-is/web-access",
-      "stargazers_count": 9564,
+      "stargazers_count": 9565,
       "forks_count": 683,
       "created_at": "2026-03-18T05:54:57Z",
       "updated_at": "2026-10-14T11:30:02Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984010+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608246+00:00",
       "override": false
     },
     {
@@ -1633,14 +1661,14 @@
         "vps"
       ],
       "html_url": "https://github.com/Dokploy/dokploy",
-      "stargazers_count": 39126,
-      "forks_count": 3274,
+      "stargazers_count": 39130,
+      "forks_count": 3277,
       "created_at": "2024-04-19T07:49:30Z",
-      "updated_at": "2026-12-18T16:07:06Z",
+      "updated_at": "2026-12-19T16:46:00Z",
       "categories": [
         "dev-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984017+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608249+00:00",
       "override": false
     },
     {
@@ -1664,7 +1692,7 @@
         "skills",
         "video-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984024+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608253+00:00",
       "override": false
     },
     {
@@ -1673,7 +1701,7 @@
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/chenjin-cmd/xhs-virtual-product",
-      "stargazers_count": 1059,
+      "stargazers_count": 1063,
       "forks_count": 136,
       "created_at": "2026-07-19T04:37:53Z",
       "updated_at": "2026-09-30T23:13:30Z",
@@ -1681,7 +1709,7 @@
         "skills",
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984032+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608256+00:00",
       "override": false
     },
     {
@@ -1697,14 +1725,14 @@
         "design-engineering"
       ],
       "html_url": "https://github.com/emilkowalski/skills",
-      "stargazers_count": 66593,
-      "forks_count": 4044,
+      "stargazers_count": 66796,
+      "forks_count": 4064,
       "created_at": "2026-03-16T13:52:31Z",
       "updated_at": "2026-12-17T15:15:45Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984039+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608260+00:00",
       "override": false
     },
     {
@@ -1726,7 +1754,7 @@
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984047+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608265+00:00",
       "override": false
     },
     {
@@ -1751,15 +1779,15 @@
         "web-analytics"
       ],
       "html_url": "https://github.com/PostHog/posthog",
-      "stargazers_count": 41631,
-      "forks_count": 3840,
+      "stargazers_count": 41650,
+      "forks_count": 3847,
       "created_at": "2020-01-23T22:46:58Z",
-      "updated_at": "2026-12-15T15:35:05Z",
+      "updated_at": "2026-12-19T00:49:51Z",
       "categories": [
         "dev-tools",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984054+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608269+00:00",
       "override": false
     },
     {
@@ -1768,14 +1796,14 @@
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/threerocks/hand-drawn-styles",
-      "stargazers_count": 2803,
+      "stargazers_count": 2804,
       "forks_count": 298,
       "created_at": "2026-06-28T15:35:13Z",
       "updated_at": "2026-12-08T16:49:15Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984061+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608272+00:00",
       "override": false
     },
     {
@@ -1795,7 +1823,7 @@
         "second-brain"
       ],
       "html_url": "https://github.com/helloianneo/obsidian-ai-second-brain",
-      "stargazers_count": 335,
+      "stargazers_count": 336,
       "forks_count": 32,
       "created_at": "2026-04-13T08:59:07Z",
       "updated_at": "2026-12-15T02:45:19Z",
@@ -1803,7 +1831,7 @@
         "obsidian",
         "knowledge-management"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984069+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608278+00:00",
       "override": false
     },
     {
@@ -1820,14 +1848,14 @@
         "xiaohei"
       ],
       "html_url": "https://github.com/helloianneo/ian-xiaohei-illustrations",
-      "stargazers_count": 13586,
-      "forks_count": 1563,
+      "stargazers_count": 13596,
+      "forks_count": 1562,
       "created_at": "2026-05-27T22:47:56Z",
       "updated_at": "2026-12-15T02:45:00Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984085+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608281+00:00",
       "override": false
     },
     {
@@ -1836,14 +1864,14 @@
       "language": "TypeScript",
       "topics": [],
       "html_url": "https://github.com/injaneity/pi-computer-use",
-      "stargazers_count": 2189,
+      "stargazers_count": 2190,
       "forks_count": 162,
       "created_at": "2026-04-20T10:18:18Z",
       "updated_at": "2026-11-29T07:22:52Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984093+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608285+00:00",
       "override": false
     },
     {
@@ -1861,14 +1889,14 @@
         "workflow"
       ],
       "html_url": "https://github.com/AlephAITech/WorkBuddyGuide",
-      "stargazers_count": 4028,
+      "stargazers_count": 4030,
       "forks_count": 577,
       "created_at": "2026-07-10T04:13:51Z",
       "updated_at": "2026-11-15T10:26:08Z",
       "categories": [
         "guide"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984100+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608288+00:00",
       "override": false
     },
     {
@@ -1898,7 +1926,7 @@
         "vlm"
       ],
       "html_url": "https://github.com/momozi1996/awesome-ai-persona-skills",
-      "stargazers_count": 1155,
+      "stargazers_count": 1142,
       "forks_count": 111,
       "created_at": "2026-04-10T10:01:59Z",
       "updated_at": "2026-09-02T14:50:23Z",
@@ -1906,7 +1934,7 @@
         "skills",
         "resource-collections"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984107+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608291+00:00",
       "override": false
     },
     {
@@ -1917,14 +1945,14 @@
         "skills"
       ],
       "html_url": "https://github.com/tmstack/awesome-persona-skills",
-      "stargazers_count": 4835,
+      "stargazers_count": 4842,
       "forks_count": 407,
       "created_at": "2026-04-06T01:49:23Z",
       "updated_at": "2026-11-20T05:40:42Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984115+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608295+00:00",
       "override": false
     },
     {
@@ -1940,7 +1968,7 @@
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984122+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608298+00:00",
       "override": false
     },
     {
@@ -1956,7 +1984,7 @@
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984129+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608302+00:00",
       "override": false
     },
     {
@@ -1972,7 +2000,7 @@
       "categories": [
         "dev-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984136+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608305+00:00",
       "override": false
     },
     {
@@ -2002,14 +2030,14 @@
         "video-generation"
       ],
       "html_url": "https://github.com/ChatCut-Inc/agent-plugin",
-      "stargazers_count": 1206,
-      "forks_count": 102,
+      "stargazers_count": 1209,
+      "forks_count": 104,
       "created_at": "2026-06-25T09:45:29Z",
       "updated_at": "2026-12-18T15:40:40Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984144+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608309+00:00",
       "override": false
     },
     {
@@ -2027,14 +2055,14 @@
         "youtube"
       ],
       "html_url": "https://github.com/Hao0321/video-autopilot-kit",
-      "stargazers_count": 2439,
+      "stargazers_count": 2438,
       "forks_count": 395,
       "created_at": "2026-06-01T14:38:19Z",
       "updated_at": "2026-12-02T06:51:51Z",
       "categories": [
         "video-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984151+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608315+00:00",
       "override": false
     },
     {
@@ -2047,14 +2075,14 @@
         "indie-developer"
       ],
       "html_url": "https://github.com/1c7/chinese-independent-developer",
-      "stargazers_count": 62800,
-      "forks_count": 5746,
+      "stargazers_count": 62832,
+      "forks_count": 5752,
       "created_at": "2017-09-21T11:08:23Z",
-      "updated_at": "2026-12-18T08:16:23Z",
+      "updated_at": "2026-12-19T16:36:01Z",
       "categories": [
         "resource-collections"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984163+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608317+00:00",
       "override": false
     },
     {
@@ -2063,8 +2091,8 @@
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/bradautomates/claude-video",
-      "stargazers_count": 23880,
-      "forks_count": 2629,
+      "stargazers_count": 23934,
+      "forks_count": 2642,
       "created_at": "2026-04-24T04:40:43Z",
       "updated_at": "2026-09-25T01:25:54Z",
       "categories": [
@@ -2072,7 +2100,7 @@
         "multimodal",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984170+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608321+00:00",
       "override": false
     },
     {
@@ -2096,14 +2124,14 @@
         "tui"
       ],
       "html_url": "https://github.com/apache/maka",
-      "stargazers_count": 6048,
+      "stargazers_count": 6062,
       "forks_count": 602,
       "created_at": "2026-05-27T15:46:05Z",
-      "updated_at": "2026-12-18T18:08:05Z",
+      "updated_at": "2026-12-19T17:54:07Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984178+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608325+00:00",
       "override": false
     },
     {
@@ -2127,14 +2155,14 @@
         "vulnerability-research"
       ],
       "html_url": "https://github.com/larlarua/AutoCVE",
-      "stargazers_count": 1225,
-      "forks_count": 146,
+      "stargazers_count": 1228,
+      "forks_count": 147,
       "created_at": "2026-06-15T14:50:47Z",
       "updated_at": "2026-10-01T05:08:03Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984190+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608329+00:00",
       "override": true
     },
     {
@@ -2152,14 +2180,14 @@
         "google-cloud"
       ],
       "html_url": "https://github.com/google/agents-cli",
-      "stargazers_count": 6600,
-      "forks_count": 770,
+      "stargazers_count": 6612,
+      "forks_count": 771,
       "created_at": "2026-04-08T17:09:55Z",
       "updated_at": "2026-12-18T18:28:43Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984201+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608334+00:00",
       "override": true
     },
     {
@@ -2183,14 +2211,14 @@
         "skills"
       ],
       "html_url": "https://github.com/alchaincyf/darwin-skill",
-      "stargazers_count": 7368,
+      "stargazers_count": 7391,
       "forks_count": 748,
       "created_at": "2026-04-13T08:57:49Z",
       "updated_at": "2026-12-11T09:08:38Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984210+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608338+00:00",
       "override": true
     },
     {
@@ -2220,14 +2248,14 @@
         "skills"
       ],
       "html_url": "https://github.com/alchaincyf/zhangxuefeng-skill",
-      "stargazers_count": 10914,
-      "forks_count": 2698,
+      "stargazers_count": 10916,
+      "forks_count": 2695,
       "created_at": "2026-04-05T11:37:18Z",
       "updated_at": "2026-10-13T06:56:37Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984218+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608342+00:00",
       "override": true
     },
     {
@@ -2253,14 +2281,14 @@
         "xlsx"
       ],
       "html_url": "https://github.com/opendatalab/MinerU",
-      "stargazers_count": 85400,
-      "forks_count": 7015,
+      "stargazers_count": 85437,
+      "forks_count": 7016,
       "created_at": "2024-02-29T08:52:34Z",
-      "updated_at": "2026-12-18T18:21:29Z",
+      "updated_at": "2026-12-19T18:19:15Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984226+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608346+00:00",
       "override": false
     },
     {
@@ -2273,14 +2301,14 @@
         "tutorial"
       ],
       "html_url": "https://github.com/luongnv89/claude-howto",
-      "stargazers_count": 48055,
-      "forks_count": 5810,
+      "stargazers_count": 48066,
+      "forks_count": 5813,
       "created_at": "2025-11-07T22:59:34Z",
       "updated_at": "2026-12-12T14:32:53Z",
       "categories": [
         "education-resources"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984233+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608350+00:00",
       "override": false
     },
     {
@@ -2295,14 +2323,14 @@
         "codex"
       ],
       "html_url": "https://github.com/garrytan/gstack",
-      "stargazers_count": 144827,
+      "stargazers_count": 144984,
       "forks_count": 21471,
       "created_at": "2026-03-11T21:22:45Z",
-      "updated_at": "2026-12-18T18:33:51Z",
+      "updated_at": "2026-12-19T18:37:14Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984240+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608355+00:00",
       "override": false
     },
     {
@@ -2311,14 +2339,14 @@
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/wbh604/UZI-Skill",
-      "stargazers_count": 7846,
-      "forks_count": 1097,
+      "stargazers_count": 7848,
+      "forks_count": 1096,
       "created_at": "2026-04-16T07:36:06Z",
       "updated_at": "2026-12-11T03:05:15Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984253+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608359+00:00",
       "override": false
     },
     {
@@ -2350,7 +2378,7 @@
         "skills",
         "education-resources"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984260+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608362+00:00",
       "override": false
     },
     {
@@ -2380,14 +2408,14 @@
         "prompt-engineering"
       ],
       "html_url": "https://github.com/alirezarezvani/claude-skills",
-      "stargazers_count": 31409,
-      "forks_count": 4279,
+      "stargazers_count": 31438,
+      "forks_count": 4284,
       "created_at": "2025-10-19T04:04:05Z",
       "updated_at": "2026-12-05T05:05:04Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984267+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608365+00:00",
       "override": false
     },
     {
@@ -2406,15 +2434,15 @@
         "spec"
       ],
       "html_url": "https://github.com/rpamis/comet",
-      "stargazers_count": 3350,
+      "stargazers_count": 3347,
       "forks_count": 319,
       "created_at": "2026-05-14T09:22:35Z",
-      "updated_at": "2026-12-18T15:02:43Z",
+      "updated_at": "2026-12-19T06:06:44Z",
       "categories": [
         "skills",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984275+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608368+00:00",
       "override": false
     },
     {
@@ -2437,14 +2465,14 @@
         "situation"
       ],
       "html_url": "https://github.com/koala73/worldmonitor",
-      "stargazers_count": 95570,
-      "forks_count": 14633,
+      "stargazers_count": 95711,
+      "forks_count": 14646,
       "created_at": "2026-01-08T17:26:06Z",
-      "updated_at": "2026-12-18T18:28:52Z",
+      "updated_at": "2026-12-19T18:56:28Z",
       "categories": [
         "ai-monitoring"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984282+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608372+00:00",
       "override": false
     },
     {
@@ -2460,7 +2488,7 @@
       "categories": [
         "music-entertainment"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984289+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608375+00:00",
       "override": false
     },
     {
@@ -2481,14 +2509,14 @@
         "web-design"
       ],
       "html_url": "https://github.com/Leonxlnx/taste-skill",
-      "stargazers_count": 130946,
-      "forks_count": 8879,
+      "stargazers_count": 131311,
+      "forks_count": 8920,
       "created_at": "2026-02-19T21:44:05Z",
-      "updated_at": "2026-12-18T17:17:40Z",
+      "updated_at": "2026-12-19T12:30:46Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984296+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608378+00:00",
       "override": false
     },
     {
@@ -2517,14 +2545,14 @@
         "zendesk"
       ],
       "html_url": "https://github.com/chatwoot/chatwoot",
-      "stargazers_count": 41638,
-      "forks_count": 10175,
+      "stargazers_count": 41665,
+      "forks_count": 10187,
       "created_at": "2019-08-14T06:50:51Z",
       "updated_at": "2026-12-18T16:03:26Z",
       "categories": [
         "customer-support"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984303+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608382+00:00",
       "override": false
     },
     {
@@ -2540,7 +2568,7 @@
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984312+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608387+00:00",
       "override": false
     },
     {
@@ -2557,14 +2585,14 @@
         "product-management"
       ],
       "html_url": "https://github.com/phuryn/pm-skills",
-      "stargazers_count": 28835,
-      "forks_count": 2900,
+      "stargazers_count": 28851,
+      "forks_count": 2899,
       "created_at": "2026-03-01T23:33:44Z",
       "updated_at": "2026-11-08T23:10:04Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984320+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608393+00:00",
       "override": false
     },
     {
@@ -2591,14 +2619,14 @@
         "youtube-transcript"
       ],
       "html_url": "https://github.com/Panniantong/Agent-Reach",
-      "stargazers_count": 121917,
-      "forks_count": 11070,
+      "stargazers_count": 122182,
+      "forks_count": 11101,
       "created_at": "2026-02-24T02:10:24Z",
       "updated_at": "2026-12-12T07:17:28Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984332+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608398+00:00",
       "override": false
     },
     {
@@ -2628,14 +2656,14 @@
         "typescript"
       ],
       "html_url": "https://github.com/CopilotKit/CopilotKit",
-      "stargazers_count": 39333,
-      "forks_count": 4918,
+      "stargazers_count": 39336,
+      "forks_count": 4917,
       "created_at": "2023-06-19T04:08:31Z",
-      "updated_at": "2026-12-18T14:44:55Z",
+      "updated_at": "2026-12-19T11:25:55Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984339+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608402+00:00",
       "override": false
     },
     {
@@ -2651,15 +2679,15 @@
         "repository-level-context"
       ],
       "html_url": "https://github.com/alibaba/open-code-review",
-      "stargazers_count": 59625,
-      "forks_count": 4719,
+      "stargazers_count": 59670,
+      "forks_count": 4724,
       "created_at": "2026-05-18T02:16:36Z",
-      "updated_at": "2026-12-18T11:18:07Z",
+      "updated_at": "2026-12-19T14:20:04Z",
       "categories": [
         "ai-tools",
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984346+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608406+00:00",
       "override": false
     },
     {
@@ -2668,14 +2696,14 @@
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/zhinianboke/xianyu-auto-reply",
-      "stargazers_count": 8719,
-      "forks_count": 2194,
+      "stargazers_count": 8728,
+      "forks_count": 2191,
       "created_at": "2025-07-24T04:04:11Z",
-      "updated_at": "2026-12-18T12:15:56Z",
+      "updated_at": "2026-12-19T13:30:39Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984353+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608409+00:00",
       "override": false
     },
     {
@@ -2691,7 +2719,7 @@
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984360+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608412+00:00",
       "override": false
     },
     {
@@ -2718,14 +2746,14 @@
         "vibe-coding"
       ],
       "html_url": "https://github.com/KnowifyLab/Understand-Anything",
-      "stargazers_count": 96942,
-      "forks_count": 8237,
+      "stargazers_count": 97045,
+      "forks_count": 8247,
       "created_at": "2026-03-15T02:30:51Z",
-      "updated_at": "2026-12-18T12:38:26Z",
+      "updated_at": "2026-12-19T13:31:13Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984367+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608416+00:00",
       "override": false
     },
     {
@@ -2734,14 +2762,14 @@
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/HKUDS/CLI-Anything",
-      "stargazers_count": 74579,
-      "forks_count": 6844,
+      "stargazers_count": 74744,
+      "forks_count": 6865,
       "created_at": "2026-03-08T13:52:57Z",
       "updated_at": "2026-11-20T10:05:15Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984374+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608419+00:00",
       "override": false
     },
     {
@@ -2759,15 +2787,15 @@
         "prompt-engineering"
       ],
       "html_url": "https://github.com/Imbad0202/academic-research-skills",
-      "stargazers_count": 61107,
-      "forks_count": 4634,
+      "stargazers_count": 61203,
+      "forks_count": 4643,
       "created_at": "2026-02-26T06:31:01Z",
-      "updated_at": "2026-12-18T07:23:21Z",
+      "updated_at": "2026-12-19T09:51:14Z",
       "categories": [
         "skills",
         "education-resources"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984382+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608423+00:00",
       "override": false
     },
     {
@@ -2789,14 +2817,14 @@
         "tauri"
       ],
       "html_url": "https://github.com/tinyhumansai/openhuman",
-      "stargazers_count": 43223,
-      "forks_count": 4245,
+      "stargazers_count": 43241,
+      "forks_count": 4251,
       "created_at": "2026-02-18T20:01:27Z",
       "updated_at": "2026-12-15T11:30:52Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984389+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608428+00:00",
       "override": false
     },
     {
@@ -2805,14 +2833,14 @@
       "language": "TypeScript",
       "topics": [],
       "html_url": "https://github.com/colbymchenry/codegraph",
-      "stargazers_count": 80422,
-      "forks_count": 5370,
+      "stargazers_count": 80464,
+      "forks_count": 5371,
       "created_at": "2026-01-18T21:45:37Z",
       "updated_at": "2026-12-13T02:27:45Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984398+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608434+00:00",
       "override": true
     },
     {
@@ -2836,17 +2864,18 @@
         "omp",
         "openclaw",
         "opencode",
+        "orca-plugin",
         "pi"
       ],
       "html_url": "https://github.com/rohitg00/agentmemory",
-      "stargazers_count": 30992,
-      "forks_count": 2774,
+      "stargazers_count": 31008,
+      "forks_count": 2776,
       "created_at": "2026-02-25T07:32:52Z",
-      "updated_at": "2026-12-18T18:16:53Z",
+      "updated_at": "2026-12-19T18:57:17Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984410+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608437+00:00",
       "override": false
     },
     {
@@ -2863,7 +2892,7 @@
         "skills",
         "education-resources"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984417+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608440+00:00",
       "override": false
     },
     {
@@ -2873,13 +2902,13 @@
       "topics": [],
       "html_url": "https://github.com/Fokkyp/SoftwareCopyright-Skill",
       "stargazers_count": 6801,
-      "forks_count": 942,
+      "forks_count": 943,
       "created_at": "2026-04-29T10:07:08Z",
       "updated_at": "2026-12-03T03:36:24Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984429+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608444+00:00",
       "override": false
     },
     {
@@ -2909,15 +2938,15 @@
         "tree-sitter"
       ],
       "html_url": "https://github.com/Graphify-Labs/graphify",
-      "stargazers_count": 162413,
-      "forks_count": 15691,
+      "stargazers_count": 162739,
+      "forks_count": 15734,
       "created_at": "2026-04-03T15:49:07Z",
       "updated_at": "2026-12-18T09:30:57Z",
       "categories": [
         "skills",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984436+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608447+00:00",
       "override": false
     },
     {
@@ -2926,14 +2955,14 @@
       "language": "Rust",
       "topics": [],
       "html_url": "https://github.com/BigPizzaV3/CodexPlusPlus",
-      "stargazers_count": 33804,
-      "forks_count": 2229,
+      "stargazers_count": 33826,
+      "forks_count": 2232,
       "created_at": "2026-05-06T09:32:49Z",
-      "updated_at": "2026-12-18T11:29:23Z",
+      "updated_at": "2026-12-19T15:15:32Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984444+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608451+00:00",
       "override": false
     },
     {
@@ -2955,14 +2984,14 @@
         "weixin"
       ],
       "html_url": "https://github.com/doocs/md",
-      "stargazers_count": 13618,
+      "stargazers_count": 13617,
       "forks_count": 2259,
       "created_at": "2019-11-01T09:14:36Z",
-      "updated_at": "2026-12-18T14:17:34Z",
+      "updated_at": "2026-12-19T07:04:57Z",
       "categories": [
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984451+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608454+00:00",
       "override": false
     },
     {
@@ -2977,7 +3006,7 @@
         "prompts"
       ],
       "html_url": "https://github.com/yaojingang/yao-open-prompts",
-      "stargazers_count": 3016,
+      "stargazers_count": 3015,
       "forks_count": 485,
       "created_at": "2026-05-06T13:04:20Z",
       "updated_at": "2026-10-08T07:40:15Z",
@@ -2985,7 +3014,7 @@
         "skills",
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984458+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608458+00:00",
       "override": false
     },
     {
@@ -3002,7 +3031,7 @@
         "skills",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984466+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608461+00:00",
       "override": false
     },
     {
@@ -3024,15 +3053,15 @@
         "skills"
       ],
       "html_url": "https://github.com/composio-community/awesome-codex-skills",
-      "stargazers_count": 17616,
-      "forks_count": 1867,
+      "stargazers_count": 17623,
+      "forks_count": 1873,
       "created_at": "2026-01-12T11:58:21Z",
       "updated_at": "2026-07-26T01:14:54Z",
       "categories": [
         "resource-collections",
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984474+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608465+00:00",
       "override": false
     },
     {
@@ -3053,15 +3082,15 @@
         "web-ppt"
       ],
       "html_url": "https://github.com/op7418/guizang-ppt-skill",
-      "stargazers_count": 31487,
-      "forks_count": 2149,
+      "stargazers_count": 31514,
+      "forks_count": 2148,
       "created_at": "2026-04-23T13:23:07Z",
       "updated_at": "2026-10-30T12:45:28Z",
       "categories": [
         "skills",
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984481+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608470+00:00",
       "override": false
     },
     {
@@ -3070,14 +3099,14 @@
       "language": "Go",
       "topics": [],
       "html_url": "https://github.com/fish2018/pansou",
-      "stargazers_count": 15637,
-      "forks_count": 3762,
+      "stargazers_count": 15642,
+      "forks_count": 3763,
       "created_at": "2025-07-10T07:17:46Z",
       "updated_at": "2026-10-12T06:00:52Z",
       "categories": [
         "resource-collections"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984497+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608475+00:00",
       "override": true
     },
     {
@@ -3107,15 +3136,15 @@
         "visual-ai"
       ],
       "html_url": "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
-      "stargazers_count": 17472,
-      "forks_count": 1754,
+      "stargazers_count": 17475,
+      "forks_count": 1753,
       "created_at": "2026-04-18T11:22:14Z",
       "updated_at": "2026-07-18T06:23:28Z",
       "categories": [
         "resource-collections",
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984505+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608478+00:00",
       "override": false
     },
     {
@@ -3130,14 +3159,14 @@
         "spec-driven-development"
       ],
       "html_url": "https://github.com/bmad-code-org/BMAD-METHOD",
-      "stargazers_count": 56987,
-      "forks_count": 6286,
+      "stargazers_count": 57032,
+      "forks_count": 6289,
       "created_at": "2025-04-13T14:54:25Z",
-      "updated_at": "2026-12-18T18:00:19Z",
+      "updated_at": "2026-12-19T06:15:24Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984513+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608482+00:00",
       "override": true
     },
     {
@@ -3152,7 +3181,7 @@
         "harness"
       ],
       "html_url": "https://github.com/mindfold-ai/Trellis",
-      "stargazers_count": 15206,
+      "stargazers_count": 15202,
       "forks_count": 930,
       "created_at": "2026-01-26T11:49:10Z",
       "updated_at": "2026-09-29T12:35:32Z",
@@ -3160,7 +3189,7 @@
         "ai-tools",
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984520+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608485+00:00",
       "override": false
     },
     {
@@ -3169,7 +3198,7 @@
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/codestable/CodeStable",
-      "stargazers_count": 1100,
+      "stargazers_count": 1099,
       "forks_count": 81,
       "created_at": "2026-04-12T22:21:55Z",
       "updated_at": "2026-08-18T01:06:33Z",
@@ -3177,7 +3206,7 @@
         "dev-tools",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984527+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608489+00:00",
       "override": false
     },
     {
@@ -3186,14 +3215,14 @@
       "language": "Go",
       "topics": [],
       "html_url": "https://github.com/multica-ai/multica",
-      "stargazers_count": 60899,
-      "forks_count": 8018,
+      "stargazers_count": 60982,
+      "forks_count": 8022,
       "created_at": "2026-01-13T17:59:46Z",
-      "updated_at": "2026-12-18T18:58:40Z",
+      "updated_at": "2026-12-19T18:47:08Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984535+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608492+00:00",
       "override": false
     },
     {
@@ -3212,14 +3241,14 @@
       ],
       "html_url": "https://github.com/yaojingang/yao-meta-skill",
       "stargazers_count": 2740,
-      "forks_count": 262,
+      "forks_count": 261,
       "created_at": "2026-03-31T11:59:35Z",
       "updated_at": "2026-11-09T13:15:28Z",
       "categories": [
         "skills",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984542+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608495+00:00",
       "override": false
     },
     {
@@ -3249,15 +3278,15 @@
         "ui-design"
       ],
       "html_url": "https://github.com/alchaincyf/huashu-design",
-      "stargazers_count": 32518,
-      "forks_count": 3373,
+      "stargazers_count": 32556,
+      "forks_count": 3374,
       "created_at": "2026-04-19T14:42:06Z",
       "updated_at": "2026-12-10T21:48:38Z",
       "categories": [
         "skills",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984550+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608498+00:00",
       "override": false
     },
     {
@@ -3277,15 +3306,15 @@
         "specification"
       ],
       "html_url": "https://github.com/Fission-AI/OpenSpec",
-      "stargazers_count": 77375,
+      "stargazers_count": 77428,
       "forks_count": 5303,
       "created_at": "2025-08-05T10:37:45Z",
-      "updated_at": "2026-12-18T17:03:59Z",
+      "updated_at": "2026-12-19T17:05:28Z",
       "categories": [
         "skills",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984557+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608502+00:00",
       "override": false
     },
     {
@@ -3305,15 +3334,15 @@
         "slides"
       ],
       "html_url": "https://github.com/hugohe3/ppt-master",
-      "stargazers_count": 85498,
-      "forks_count": 6582,
+      "stargazers_count": 85652,
+      "forks_count": 6589,
       "created_at": "2025-12-10T06:54:33Z",
-      "updated_at": "2026-12-18T09:18:17Z",
+      "updated_at": "2026-12-19T09:44:54Z",
       "categories": [
         "ai-content-creation",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984564+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608507+00:00",
       "override": false
     },
     {
@@ -3336,14 +3365,14 @@
         "openai"
       ],
       "html_url": "https://github.com/NousResearch/hermes-agent",
-      "stargazers_count": 274206,
-      "forks_count": 62642,
+      "stargazers_count": 274516,
+      "forks_count": 62710,
       "created_at": "2025-07-22T22:22:28Z",
-      "updated_at": "2026-12-18T18:57:52Z",
+      "updated_at": "2026-12-19T18:34:42Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984576+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608511+00:00",
       "override": false
     },
     {
@@ -3367,7 +3396,7 @@
         "seo"
       ],
       "html_url": "https://github.com/yaojingang/GEOFlow",
-      "stargazers_count": 4308,
+      "stargazers_count": 4310,
       "forks_count": 991,
       "created_at": "2026-04-13T11:42:03Z",
       "updated_at": "2026-12-14T14:30:33Z",
@@ -3375,7 +3404,7 @@
         "ai-content-creation",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984584+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608514+00:00",
       "override": false
     },
     {
@@ -3405,14 +3434,14 @@
         "vibe-coding"
       ],
       "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stargazers_count": 73343,
-      "forks_count": 7134,
+      "stargazers_count": 74029,
+      "forks_count": 7174,
       "created_at": "2025-10-31T14:15:28Z",
-      "updated_at": "2026-12-18T06:33:30Z",
+      "updated_at": "2026-12-19T06:33:21Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984593+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608518+00:00",
       "override": true
     },
     {
@@ -3437,14 +3466,14 @@
         "windows"
       ],
       "html_url": "https://github.com/getpaseo/paseo",
-      "stargazers_count": 28397,
-      "forks_count": 3545,
+      "stargazers_count": 28442,
+      "forks_count": 3557,
       "created_at": "2025-10-13T12:27:02Z",
-      "updated_at": "2026-12-18T18:47:07Z",
+      "updated_at": "2026-12-19T18:59:40Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984601+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608522+00:00",
       "override": true
     },
     {
@@ -3474,15 +3503,15 @@
         "supermemory"
       ],
       "html_url": "https://github.com/thedotmack/claude-mem",
-      "stargazers_count": 123330,
-      "forks_count": 10832,
+      "stargazers_count": 123446,
+      "forks_count": 10856,
       "created_at": "2025-08-31T20:50:03Z",
-      "updated_at": "2026-12-18T18:49:59Z",
+      "updated_at": "2026-12-19T18:56:03Z",
       "categories": [
         "ai-tools",
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984610+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608526+00:00",
       "override": false
     },
     {
@@ -3491,14 +3520,14 @@
       "language": "",
       "topics": [],
       "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
-      "stargazers_count": 241903,
-      "forks_count": 24077,
+      "stargazers_count": 242040,
+      "forks_count": 24089,
       "created_at": "2026-01-27T03:53:13Z",
       "updated_at": "2026-04-20T10:05:04Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984617+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608529+00:00",
       "override": false
     },
     {
@@ -3507,14 +3536,14 @@
       "language": "Shell",
       "topics": [],
       "html_url": "https://github.com/mattpocock/skills",
-      "stargazers_count": 351878,
-      "forks_count": 29836,
+      "stargazers_count": 352881,
+      "forks_count": 29923,
       "created_at": "2026-02-03T11:15:53Z",
-      "updated_at": "2026-12-18T14:01:40Z",
+      "updated_at": "2026-12-19T13:36:11Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984625+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608532+00:00",
       "override": false
     },
     {
@@ -3534,15 +3563,15 @@
         "vibe-coding"
       ],
       "html_url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
-      "stargazers_count": 41395,
+      "stargazers_count": 41398,
       "forks_count": 3684,
       "created_at": "2026-01-09T03:36:29Z",
-      "updated_at": "2026-12-18T18:18:41Z",
+      "updated_at": "2026-12-19T17:33:34Z",
       "categories": [
         "ai-tools",
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984632+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608535+00:00",
       "override": false
     },
     {
@@ -3562,14 +3591,14 @@
         "yaml"
       ],
       "html_url": "https://github.com/coleam00/Archon",
-      "stargazers_count": 24149,
+      "stargazers_count": 24158,
       "forks_count": 3546,
       "created_at": "2025-02-07T21:04:12Z",
-      "updated_at": "2026-12-18T18:49:15Z",
+      "updated_at": "2026-12-19T06:38:19Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984641+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608539+00:00",
       "override": true
     },
     {
@@ -3588,14 +3617,14 @@
         "vibecoding"
       ],
       "html_url": "https://github.com/VoltAgent/awesome-design-md",
-      "stargazers_count": 142401,
-      "forks_count": 15372,
+      "stargazers_count": 142800,
+      "forks_count": 15390,
       "created_at": "2026-03-31T16:37:01Z",
       "updated_at": "2026-12-11T11:18:58Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984648+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608545+00:00",
       "override": false
     },
     {
@@ -3611,7 +3640,7 @@
       "categories": [
         "dev-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984660+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608548+00:00",
       "override": false
     },
     {
@@ -3641,14 +3670,14 @@
         "skills"
       ],
       "html_url": "https://github.com/alchaincyf/nuwa-skill",
-      "stargazers_count": 40742,
-      "forks_count": 5124,
+      "stargazers_count": 40796,
+      "forks_count": 5126,
       "created_at": "2026-04-05T04:33:04Z",
       "updated_at": "2026-12-10T21:48:40Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984668+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608551+00:00",
       "override": false
     },
     {
@@ -3664,7 +3693,7 @@
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984676+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608556+00:00",
       "override": true
     },
     {
@@ -3692,15 +3721,15 @@
         "typescript"
       ],
       "html_url": "https://github.com/f/prompts.chat",
-      "stargazers_count": 180318,
-      "forks_count": 22874,
+      "stargazers_count": 180379,
+      "forks_count": 22883,
       "created_at": "2022-12-05T13:54:13Z",
-      "updated_at": "2026-12-18T07:15:03Z",
+      "updated_at": "2026-12-19T07:05:37Z",
       "categories": [
         "ai-content-creation",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984686+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608560+00:00",
       "override": true
     },
     {
@@ -3728,14 +3757,14 @@
         "typescript"
       ],
       "html_url": "https://github.com/bytedance/deer-flow",
-      "stargazers_count": 86604,
-      "forks_count": 12300,
+      "stargazers_count": 86630,
+      "forks_count": 12310,
       "created_at": "2025-05-07T02:50:19Z",
-      "updated_at": "2026-12-18T15:39:16Z",
+      "updated_at": "2026-12-19T14:34:00Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984694+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608564+00:00",
       "override": false
     },
     {
@@ -3752,14 +3781,14 @@
         "typescript"
       ],
       "html_url": "https://github.com/jarrodwatts/claude-hud",
-      "stargazers_count": 29410,
+      "stargazers_count": 29421,
       "forks_count": 1362,
       "created_at": "2026-01-02T01:35:07Z",
       "updated_at": "2026-12-17T14:23:40Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984702+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608567+00:00",
       "override": true
     },
     {
@@ -3768,14 +3797,14 @@
       "language": "Python",
       "topics": [],
       "html_url": "https://github.com/imraywang/wewrite",
-      "stargazers_count": 3886,
-      "forks_count": 583,
+      "stargazers_count": 3894,
+      "forks_count": 584,
       "created_at": "2026-03-26T14:18:54Z",
       "updated_at": "2026-12-14T17:33:32Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984709+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608571+00:00",
       "override": false
     },
     {
@@ -3789,14 +3818,14 @@
         "openclaw-skills"
       ],
       "html_url": "https://github.com/JimLiu/baoyu-skills",
-      "stargazers_count": 28513,
+      "stargazers_count": 28528,
       "forks_count": 3080,
       "created_at": "2026-01-13T03:04:56Z",
       "updated_at": "2026-11-20T05:47:41Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984717+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608574+00:00",
       "override": false
     },
     {
@@ -3822,14 +3851,14 @@
         "web-automation"
       ],
       "html_url": "https://github.com/jackwener/OpenCLI",
-      "stargazers_count": 33609,
-      "forks_count": 3264,
+      "stargazers_count": 33627,
+      "forks_count": 3269,
       "created_at": "2026-03-14T22:10:23Z",
       "updated_at": "2026-12-16T12:21:50Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984724+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608577+00:00",
       "override": false
     },
     {
@@ -3838,14 +3867,14 @@
       "language": "TypeScript",
       "topics": [],
       "html_url": "https://github.com/lijigang/ljg-skills",
-      "stargazers_count": 7920,
+      "stargazers_count": 7921,
       "forks_count": 872,
       "created_at": "2026-03-08T03:08:33Z",
       "updated_at": "2026-11-02T09:23:57Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984732+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608582+00:00",
       "override": false
     },
     {
@@ -3868,14 +3897,14 @@
         "xianyu-bot"
       ],
       "html_url": "https://github.com/Usagi-org/ai-goofish-monitor",
-      "stargazers_count": 22454,
-      "forks_count": 3547,
+      "stargazers_count": 22494,
+      "forks_count": 3552,
       "created_at": "2025-07-16T08:13:41Z",
       "updated_at": "2026-12-18T02:31:07Z",
       "categories": [
         "ai-monitoring"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984747+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608587+00:00",
       "override": true
     },
     {
@@ -3905,15 +3934,15 @@
         "xiaohongshu"
       ],
       "html_url": "https://github.com/iniwap/AIWriteX",
-      "stargazers_count": 2458,
-      "forks_count": 450,
+      "stargazers_count": 2462,
+      "forks_count": 451,
       "created_at": "2025-04-02T07:28:12Z",
       "updated_at": "2026-12-14T12:51:15Z",
       "categories": [
         "ai-content-creation",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984754+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608592+00:00",
       "override": false
     },
     {
@@ -3931,14 +3960,14 @@
         "openai"
       ],
       "html_url": "https://github.com/router-for-me/CLIProxyAPI",
-      "stargazers_count": 60923,
-      "forks_count": 9322,
+      "stargazers_count": 60981,
+      "forks_count": 9326,
       "created_at": "2025-07-01T19:43:27Z",
-      "updated_at": "2026-12-18T14:20:15Z",
+      "updated_at": "2026-12-19T16:56:50Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984762+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608596+00:00",
       "override": false
     },
     {
@@ -3968,15 +3997,15 @@
         "research-automation"
       ],
       "html_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
-      "stargazers_count": 21054,
-      "forks_count": 1664,
+      "stargazers_count": 21070,
+      "forks_count": 1667,
       "created_at": "2026-03-10T07:31:45Z",
       "updated_at": "2026-12-15T06:31:35Z",
       "categories": [
         "skills",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984769+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608599+00:00",
       "override": false
     },
     {
@@ -4000,14 +4029,14 @@
         "state-management"
       ],
       "html_url": "https://github.com/mem0ai/mem0",
-      "stargazers_count": 70685,
-      "forks_count": 8467,
+      "stargazers_count": 70728,
+      "forks_count": 8476,
       "created_at": "2023-06-20T08:58:36Z",
       "updated_at": "2026-12-16T11:30:24Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984778+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608603+00:00",
       "override": false
     },
     {
@@ -4027,7 +4056,7 @@
         "vibe-coding"
       ],
       "html_url": "https://github.com/zarazhangrui/frontend-slides",
-      "stargazers_count": 34735,
+      "stargazers_count": 34771,
       "forks_count": 2618,
       "created_at": "2026-01-28T00:42:34Z",
       "updated_at": "2026-06-23T20:08:19Z",
@@ -4035,7 +4064,7 @@
         "skills",
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984790+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608606+00:00",
       "override": false
     },
     {
@@ -4044,14 +4073,14 @@
       "language": "Shell",
       "topics": [],
       "html_url": "https://github.com/msitarzewski/agency-agents",
-      "stargazers_count": 176800,
-      "forks_count": 28912,
+      "stargazers_count": 176921,
+      "forks_count": 28932,
       "created_at": "2025-10-13T12:12:29Z",
       "updated_at": "2026-12-03T17:06:38Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984797+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608610+00:00",
       "override": false
     },
     {
@@ -4060,7 +4089,7 @@
       "language": "JavaScript",
       "topics": [],
       "html_url": "https://github.com/hzm0321/real-time-fund",
-      "stargazers_count": 1802,
+      "stargazers_count": 1801,
       "forks_count": 510,
       "created_at": "2026-01-31T12:55:02Z",
       "updated_at": "2026-12-13T13:27:51Z",
@@ -4068,7 +4097,7 @@
         "ai-monitoring",
         "finance-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984809+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608614+00:00",
       "override": true
     },
     {
@@ -4097,14 +4126,14 @@
         "wsl-support"
       ],
       "html_url": "https://github.com/farion1231/cc-switch",
-      "stargazers_count": 162378,
-      "forks_count": 10539,
+      "stargazers_count": 162580,
+      "forks_count": 10549,
       "created_at": "2025-08-04T14:16:16Z",
-      "updated_at": "2026-12-18T14:22:47Z",
+      "updated_at": "2026-12-19T13:55:32Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984816+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608618+00:00",
       "override": false
     },
     {
@@ -4132,14 +4161,14 @@
         "webcamera"
       ],
       "html_url": "https://github.com/hacksider/Deep-Live-Cam",
-      "stargazers_count": 99649,
-      "forks_count": 14599,
+      "stargazers_count": 99667,
+      "forks_count": 14604,
       "created_at": "2023-09-24T13:19:31Z",
-      "updated_at": "2026-12-14T07:07:27Z",
+      "updated_at": "2026-12-19T14:34:00Z",
       "categories": [
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984824+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608623+00:00",
       "override": false
     },
     {
@@ -4164,14 +4193,14 @@
         "typescript"
       ],
       "html_url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "stargazers_count": 71578,
-      "forks_count": 5872,
+      "stargazers_count": 71593,
+      "forks_count": 5866,
       "created_at": "2025-12-03T01:40:05Z",
-      "updated_at": "2026-12-18T18:59:35Z",
+      "updated_at": "2026-12-19T18:59:16Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984836+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608627+00:00",
       "override": false
     },
     {
@@ -4189,15 +4218,15 @@
         "superpowers"
       ],
       "html_url": "https://github.com/obra/superpowers",
-      "stargazers_count": 340331,
-      "forks_count": 30297,
+      "stargazers_count": 340820,
+      "forks_count": 30328,
       "created_at": "2025-10-09T19:45:18Z",
       "updated_at": "2026-12-18T17:52:18Z",
       "categories": [
         "skills",
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984844+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608630+00:00",
       "override": false
     },
     {
@@ -4213,7 +4242,7 @@
       "categories": [
         "music-entertainment"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984851+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608633+00:00",
       "override": false
     },
     {
@@ -4222,14 +4251,14 @@
       "language": "Rust",
       "topics": [],
       "html_url": "https://github.com/anomalyco/opencode",
-      "stargazers_count": 234171,
-      "forks_count": 32192,
+      "stargazers_count": 234474,
+      "forks_count": 32245,
       "created_at": "2025-04-30T20:08:00Z",
-      "updated_at": "2026-12-18T18:58:38Z",
+      "updated_at": "2026-12-19T18:59:06Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984859+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608637+00:00",
       "override": false
     },
     {
@@ -4258,14 +4287,14 @@
         "workflow-automation"
       ],
       "html_url": "https://github.com/simstudioai/sim",
-      "stargazers_count": 30325,
+      "stargazers_count": 30333,
       "forks_count": 3961,
       "created_at": "2025-01-05T22:47:49Z",
-      "updated_at": "2026-12-18T18:57:43Z",
+      "updated_at": "2026-12-19T18:54:17Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984866+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608640+00:00",
       "override": false
     },
     {
@@ -4276,14 +4305,14 @@
         "agent-skills"
       ],
       "html_url": "https://github.com/anthropics/skills",
-      "stargazers_count": 209362,
-      "forks_count": 24511,
+      "stargazers_count": 209813,
+      "forks_count": 24546,
       "created_at": "2025-09-22T15:53:31Z",
       "updated_at": "2026-12-17T21:38:31Z",
       "categories": [
         "skills"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984873+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608643+00:00",
       "override": false
     },
     {
@@ -4301,14 +4330,14 @@
         "xray-core"
       ],
       "html_url": "https://github.com/7Sageer/sublink-worker",
-      "stargazers_count": 5710,
-      "forks_count": 9844,
+      "stargazers_count": 5711,
+      "forks_count": 9842,
       "created_at": "2024-07-27T08:09:07Z",
       "updated_at": "2026-12-01T12:42:07Z",
       "categories": [
         "network-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984881+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608647+00:00",
       "override": false
     },
     {
@@ -4337,14 +4366,14 @@
         "xray"
       ],
       "html_url": "https://github.com/yonggekkk/argosbx",
-      "stargazers_count": 6324,
-      "forks_count": 2403,
+      "stargazers_count": 6328,
+      "forks_count": 2404,
       "created_at": "2025-04-22T01:46:41Z",
       "updated_at": "2026-12-18T07:31:47Z",
       "categories": [
         "network-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984888+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608650+00:00",
       "override": false
     },
     {
@@ -4360,14 +4389,14 @@
         "tv-box"
       ],
       "html_url": "https://github.com/youhunwl/TVAPP",
-      "stargazers_count": 31414,
-      "forks_count": 4042,
+      "stargazers_count": 31536,
+      "forks_count": 4046,
       "created_at": "2025-03-11T01:59:36Z",
       "updated_at": "2026-12-18T07:49:44Z",
       "categories": [
         "music-entertainment"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984895+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608653+00:00",
       "override": false
     },
     {
@@ -4387,14 +4416,14 @@
         "self-hosted"
       ],
       "html_url": "https://github.com/TWO-ICE/Awesome-NAS-Docker",
-      "stargazers_count": 4472,
-      "forks_count": 622,
+      "stargazers_count": 4474,
+      "forks_count": 621,
       "created_at": "2025-03-19T03:52:16Z",
       "updated_at": "2026-12-03T07:18:24Z",
       "categories": [
         "resource-collections"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984905+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608659+00:00",
       "override": true
     },
     {
@@ -4411,14 +4440,14 @@
         "wav2lip"
       ],
       "html_url": "https://github.com/xszyou/Fay",
-      "stargazers_count": 13678,
-      "forks_count": 2374,
+      "stargazers_count": 13676,
+      "forks_count": 2375,
       "created_at": "2022-06-13T08:06:19Z",
       "updated_at": "2026-09-21T08:56:33Z",
       "categories": [
         "ai-tools"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984917+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608662+00:00",
       "override": false
     },
     {
@@ -4448,14 +4477,14 @@
         "tvbox"
       ],
       "html_url": "https://github.com/Guovin/iptv-api",
-      "stargazers_count": 26674,
-      "forks_count": 7894,
+      "stargazers_count": 26678,
+      "forks_count": 7899,
       "created_at": "2024-02-04T11:22:59Z",
       "updated_at": "2026-10-14T01:21:43Z",
       "categories": [
         "music-entertainment"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984926+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608667+00:00",
       "override": true
     },
     {
@@ -4464,14 +4493,14 @@
       "language": "",
       "topics": [],
       "html_url": "https://github.com/ruanyf/weekly",
-      "stargazers_count": 110477,
-      "forks_count": 4620,
+      "stargazers_count": 110577,
+      "forks_count": 4621,
       "created_at": "2018-10-13T12:36:07Z",
       "updated_at": "2026-12-18T00:17:02Z",
       "categories": [
         "resource-collections"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984934+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608670+00:00",
       "override": false
     },
     {
@@ -4495,14 +4524,14 @@
         "workers"
       ],
       "html_url": "https://github.com/fanmingming/live",
-      "stargazers_count": 29177,
-      "forks_count": 4238,
+      "stargazers_count": 29185,
+      "forks_count": 4237,
       "created_at": "2022-11-16T18:03:31Z",
-      "updated_at": "2026-12-18T18:21:47Z",
+      "updated_at": "2026-12-19T18:20:47Z",
       "categories": [
         "music-entertainment"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984941+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608673+00:00",
       "override": false
     },
     {
@@ -4526,14 +4555,14 @@
         "youtube-shorts"
       ],
       "html_url": "https://github.com/harry0703/MoneyPrinterTurbo",
-      "stargazers_count": 149690,
-      "forks_count": 24189,
+      "stargazers_count": 149825,
+      "forks_count": 24206,
       "created_at": "2024-03-11T02:57:34Z",
-      "updated_at": "2026-12-17T06:01:30Z",
+      "updated_at": "2026-12-19T01:19:19Z",
       "categories": [
         "ai-content-creation"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984949+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608677+00:00",
       "override": false
     },
     {
@@ -4548,14 +4577,14 @@
         "tv"
       ],
       "html_url": "https://github.com/iptv-org/iptv",
-      "stargazers_count": 147097,
-      "forks_count": 8776,
+      "stargazers_count": 147168,
+      "forks_count": 8780,
       "created_at": "2018-11-14T22:00:57Z",
-      "updated_at": "2026-12-18T16:07:17Z",
+      "updated_at": "2026-12-19T00:10:07Z",
       "categories": [
         "music-entertainment"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984956+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608681+00:00",
       "override": false
     },
     {
@@ -4564,14 +4593,14 @@
       "language": "Shell",
       "topics": [],
       "html_url": "https://github.com/YanG-1989/m3u",
-      "stargazers_count": 11549,
-      "forks_count": 1601,
+      "stargazers_count": 11548,
+      "forks_count": 1599,
       "created_at": "2022-10-03T22:33:40Z",
       "updated_at": "2026-09-18T10:28:52Z",
       "categories": [
         "music-entertainment"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984969+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608684+00:00",
       "override": false
     },
     {
@@ -4580,14 +4609,14 @@
       "language": "",
       "topics": [],
       "html_url": "https://github.com/lanceliao/china-holiday-calender",
-      "stargazers_count": 6569,
+      "stargazers_count": 6570,
       "forks_count": 249,
       "created_at": "2021-05-08T07:37:54Z",
       "updated_at": "2026-11-06T17:43:55Z",
       "categories": [
         "resource-collections"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984978+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608689+00:00",
       "override": true
     },
     {
@@ -4606,13 +4635,13 @@
       ],
       "html_url": "https://github.com/labuladong/fucking-algorithm",
       "stargazers_count": 136157,
-      "forks_count": 23458,
+      "forks_count": 23457,
       "created_at": "2020-02-19T09:01:23Z",
       "updated_at": "2026-10-18T11:43:51Z",
       "categories": [
         "education-resources"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984988+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608692+00:00",
       "override": true
     },
     {
@@ -4630,14 +4659,14 @@
         "snippets-library"
       ],
       "html_url": "https://github.com/iluwatar/java-design-patterns",
-      "stargazers_count": 94985,
-      "forks_count": 27280,
+      "stargazers_count": 94982,
+      "forks_count": 27277,
       "created_at": "2014-08-09T16:45:18Z",
       "updated_at": "2026-10-08T12:44:21Z",
       "categories": [
         "education-resources"
       ],
-      "analyzed_at": "2026-12-18T19:00:05.984997+00:00",
+      "analyzed_at": "2026-12-19T19:00:20.608698+00:00",
       "override": true
     }
   ]
